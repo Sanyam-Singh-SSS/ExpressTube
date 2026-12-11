@@ -190,7 +190,7 @@ fun PlayerScreen(
                 }
 
                 // SponsorBlock auto-skip pill
-                AnimatedVisibility(
+                androidx.compose.animation.AnimatedVisibility(
                     visible = playbackState.lastSkippedSegment != null,
                     enter = fadeIn(),
                     exit = fadeOut(),
